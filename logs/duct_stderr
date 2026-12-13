@@ -1,0 +1,130 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 03:17:02,764 [    INFO] Validating 85 files
+2026-12-13 03:17:11,763 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:17:11,781 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:17:11,783 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:17:11,831 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:17:12,394 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:17:12,761 [    INFO] [1/85] sub-M-0/sub-M-0_ses-FearLearning-earlyAcq-Mouse1_ophys.nwb: 4 issues
+2026-12-13 03:17:12,931 [    INFO] [2/85] sub-M-0/sub-M-0_ses-RewardLearning-lateAcq-Mouse1_ophys.nwb: 4 issues
+2026-12-13 03:17:13,040 [    INFO] [3/85] sub-M-0/sub-M-0_ses-FearLearning-lateAcq-Mouse1_ophys.nwb: 4 issues
+2026-12-13 03:17:13,167 [    INFO] [4/85] sub-M-0/sub-M-0_ses-RewardLearning-earlyAcq-Mouse1_ophys.nwb: 4 issues
+2026-12-13 03:17:13,333 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:17:13,620 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:17:13,986 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-13 03:17:15,281 [    INFO] [5/85] sub-H01/sub-H01_ses-1-2019-07-13-11-59-42-DiscS_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:16,189 [    INFO] [6/85] sub-H14/sub-H14_ses-14-2019-08-30-09-21-05-Disc4_ecephys+image.nwb: 14 issues
+2026-12-13 03:17:16,463 [    INFO] [7/85] sub-H37/sub-H37_ses-H37-2020-04-29-10-04-51-Disc5-9-11_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:16,745 [    INFO] [8/85] sub-H24/sub-H24_ses-H24-2019-12-27-10-25-11-Disc3_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:18,969 [    INFO] [9/85] sub-M-1/sub-M-1_ses-FearLearning-lateAcq-Mouse2_ophys.nwb: 4 issues
+2026-12-13 03:17:19,294 [    INFO] [10/85] sub-M-1/sub-M-1_ses-RewardLearning-lateAcq-Mouse2_ophys.nwb: 4 issues
+2026-12-13 03:17:19,650 [    INFO] [11/85] sub-M-1/sub-M-1_ses-RewardLearning-earlyAcq-Mouse2_ophys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-13 03:17:19,728 [    INFO] [12/85] sub-M-1/sub-M-1_ses-FearLearning-earlyAcq-Mouse2_ophys.nwb: 4 issues
+2026-12-13 03:17:20,139 [    INFO] [13/85] sub-H31/sub-H31_ses-H31-2020-04-30-09-56-31-Disc7_ecephys+image.nwb: 14 issues
+2026-12-13 03:17:22,227 [    INFO] [14/85] sub-M-4/sub-M-4_ses-FearLearning-lateAcq-Mouse5_ophys.nwb: 4 issues
+2026-12-13 03:17:23,175 [    INFO] [15/85] sub-H02/sub-H02_ses-2-2019-07-14-11-14-47-DiscS_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:23,332 [    INFO] [16/85] sub-H10/sub-H10_ses-10-2019-08-30-16-32-20-Disc4_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:23,780 [    INFO] [17/85] sub-M-4/sub-M-4_ses-RewardLearning-earlyAcq-Mouse5_ophys.nwb: 4 issues
+2026-12-13 03:17:23,810 [    INFO] [18/85] sub-M-4/sub-M-4_ses-RewardLearning-lateAcq-Mouse5_ophys.nwb: 4 issues
+2026-12-13 03:17:23,870 [    INFO] [19/85] sub-M-4/sub-M-4_ses-FearLearning-earlyAcq-Mouse5_ophys.nwb: 4 issues
+2026-12-13 03:17:25,750 [    INFO] [20/85] sub-H29/sub-H29_ses-H29-2020-02-20-13-42-59-Disc4-20k_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:27,090 [    INFO] [21/85] sub-H08/sub-H08_ses-8-2019-07-14-18-11-14-DiscS_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:28,488 [    INFO] [22/85] sub-H23/sub-H23_ses-H23-2019-12-29-09-55-50-Disc4_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:31,466 [    INFO] [23/85] sub-M-5/sub-M-5_ses-FearLearning-earlyAcq-Mouse6_ophys.nwb: 4 issues
+2026-12-13 03:17:31,605 [    INFO] [24/85] sub-H11/sub-H11_ses-11-2019-08-30-12-58-04-Disc4_ecephys+image.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-13 03:17:33,407 [    INFO] [25/85] sub-H28/sub-H28_ses-H28-2020-02-19-14-27-39-Disc3-20k_ecephys+image.nwb: 3 issues
+2026-12-13 03:17:33,506 [    INFO] [26/85] sub-H39/sub-H39_ses-H39-2020-04-29-13-33-40-Disc5_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:33,525 [    INFO] [27/85] sub-H42/sub-H42_ses-H42-2020-04-29-16-55-04-Disc5-5_ecephys+image.nwb: 14 issues
+2026-12-13 03:17:33,560 [    INFO] [28/85] sub-H28/sub-H28_ses-28-Disc4DLC-resnet50-Hao-MedPC-ephysFeb9shuffle1-800000-csv_image.nwb: 11 issues
+2026-12-13 03:17:34,241 [    INFO] [29/85] sub-M-5/sub-M-5_ses-RewardLearning-earlyAcq-Mouse6_ophys.nwb: 4 issues
+2026-12-13 03:17:34,339 [    INFO] [30/85] sub-H36/sub-H36_ses-H36-2020-04-24-12-47-33-Disc6_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:34,880 [    INFO] [31/85] sub-H40/sub-H40_ses-H40-2020-04-29-13-33-54-Disc5_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:36,402 [    INFO] [32/85] sub-M-5/sub-M-5_ses-FearLearning-lateAcq-Mouse6_ophys.nwb: 4 issues
+2026-12-13 03:17:36,540 [    INFO] [33/85] sub-M-5/sub-M-5_ses-RewardLearning-lateAcq-Mouse6_ophys.nwb: 4 issues
+2026-12-13 03:17:39,622 [    INFO] [34/85] sub-H07/sub-H07_ses-7-2019-07-13-18-44-41-DiscS_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:41,526 [    INFO] [35/85] sub-H13/sub-H13_ses-13-2019-08-30-09-21-02-Disc4_ecephys+image.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-13 03:17:41,928 [    INFO] [36/85] sub-H34/sub-H34_ses-H34-2020-04-15-12-44-32-Disc5_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:42,119 [    INFO] [37/85] sub-H41/sub-H41_ses-H41-2020-04-29-16-55-26-Disc5-9_ecephys+image.nwb: 14 issues
+2026-12-13 03:17:42,394 [    INFO] [38/85] sub-H38/sub-H38_ses-H38-2020-04-29-10-04-41-Disc5_ecephys+image.nwb: 13 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/file.py:515: UserWarning: Date is missing timezone information. Updating to local timezone.
+  args_to_set['timestamps_reference_time'] = _add_missing_timezone(timestamps_reference_time)
+2026-12-13 03:17:43,102 [    INFO] [39/85] sub-H25/sub-H25_ses-H25-2020-02-20-10-06-39-Disc4-3-5k_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:43,115 [    INFO] [40/85] sub-H27/sub-H27_ses-H27-2020-02-20-10-07-01-Disc4-20k_ecephys+image.nwb: 14 issues
+2026-12-13 03:17:45,711 [    INFO] [41/85] sub-H17/sub-H17_ses-H17-2019-10-31-14-10-52-Disc5-20khz_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:46,920 [    INFO] [42/85] sub-H22/sub-H22_ses-H22-2019-12-27-13-58-44-Disc3_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:49,673 [    INFO] [43/85] sub-H09/sub-H09_ses-9-2019-08-30-16-32-13-Disc4_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:49,832 [    INFO] [44/85] sub-M-3/sub-M-3_ses-RewardLearning-lateAcq-Mouse4_ophys.nwb: 4 issues
+2026-12-13 03:17:50,408 [    INFO] [45/85] sub-H32/sub-H32_ses-32-Disc6DLC-resnet50-Hao-MedPC-ephysFeb9shuffle1-800000-csv_image.nwb: 11 issues
+2026-12-13 03:17:50,870 [    INFO] [46/85] sub-H35/sub-H35_ses-H35-2020-04-30-09-57-13-Disc7-8-22-23_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:50,954 [    INFO] [47/85] sub-H32/sub-H32_ses-H32-2020-04-23-13-59-47-Disc5_ecephys+image.nwb: 3 issues
+2026-12-13 03:17:51,323 [    INFO] [48/85] sub-H19/sub-H19_ses-H19-2019-10-31-17-44-38-Disc5-3-5khz_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:51,550 [    INFO] [49/85] sub-H14/sub-H14_ses-14-2019-08-30-09-21-05-Disc4_ecephys+image/7b3d1d71-902d-481e-bf0b-153dc23b5671_external_file_0.mp4: OK
+2026-12-13 03:17:51,740 [    INFO] [50/85] sub-H12/sub-H12_ses-12-2019-08-30-20-05-12-Disc4_ecephys.nwb: 12 issues
+2026-12-13 03:17:52,374 [    INFO] [51/85] sub-M-3/sub-M-3_ses-FearLearning-earlyAcq-Mouse4_ophys.nwb: 4 issues
+2026-12-13 03:17:52,915 [    INFO] [52/85] sub-H33/sub-H33_ses-H33-2020-04-15-12-44-39-Disc5_ecephys+image.nwb: 13 issues
+2026-12-13 03:17:53,005 [    INFO] [53/85] sub-H37/sub-H37_ses-H37-2020-04-29-10-04-51-Disc5-9-11_ecephys+image/0b4b5c2a-5a1b-4062-81c3-f1aef63b4788_external_file_0.mp4: OK
+2026-12-13 03:17:53,100 [    INFO] [54/85] sub-H24/sub-H24_ses-H24-2019-12-27-10-25-11-Disc3_ecephys+image/a2174b1d-6cb5-4643-81a8-59bc274fe0b5_external_file_0.mp4: OK
+2026-12-13 03:17:53,179 [    INFO] [55/85] sub-H01/sub-H01_ses-1-2019-07-13-11-59-42-DiscS_ecephys+image/69b5b7f4-fc95-4cdf-8bef-7378b7d6bdd2_external_file_0.mp4: OK
+2026-12-13 03:17:53,238 [    INFO] [56/85] sub-H31/sub-H31_ses-H31-2020-04-30-09-56-31-Disc7_ecephys+image/4907fc3a-54ae-4999-b6f9-ccc8b4fa9fdd_external_file_0.mp4: OK
+2026-12-13 03:17:53,298 [    INFO] [57/85] sub-H29/sub-H29_ses-H29-2020-02-20-13-42-59-Disc4-20k_ecephys+image/72af6d45-939d-4fac-8f60-9d81438471a0_external_file_0.mkv: OK
+2026-12-13 03:17:53,360 [    INFO] [58/85] sub-H02/sub-H02_ses-2-2019-07-14-11-14-47-DiscS_ecephys+image/1c571ef8-e131-44d7-a1fd-774a13452701_external_file_0.mp4: OK
+2026-12-13 03:17:54,075 [    INFO] [59/85] sub-M-3/sub-M-3_ses-FearLearning-lateAcq-Mouse4_ophys.nwb: 4 issues
+2026-12-13 03:17:54,131 [    INFO] [60/85] sub-H10/sub-H10_ses-10-2019-08-30-16-32-20-Disc4_ecephys+image/40bea0f0-ba92-46dd-b188-4690582046a9_external_file_0.mp4: OK
+2026-12-13 03:17:54,158 [    INFO] [61/85] sub-M-3/sub-M-3_ses-RewardLearning-earlyAcq-Mouse4_ophys.nwb: 4 issues
+2026-12-13 03:17:54,215 [    INFO] [62/85] sub-H23/sub-H23_ses-H23-2019-12-29-09-55-50-Disc4_ecephys+image/237dc999-2dcf-46e8-beaa-f5c35b12641d_external_file_0.mp4: OK
+2026-12-13 03:17:54,273 [    INFO] [63/85] sub-H08/sub-H08_ses-8-2019-07-14-18-11-14-DiscS_ecephys+image/dfd2bcea-8393-430d-bbba-c298ee9f8176_external_file_0.mp4: OK
+2026-12-13 03:17:54,331 [    INFO] [64/85] sub-H42/sub-H42_ses-H42-2020-04-29-16-55-04-Disc5-5_ecephys+image/8bf939e6-ba7a-44a4-9afe-7fec3652d179_external_file_0.mp4: OK
+2026-12-13 03:17:54,388 [    INFO] [65/85] sub-H39/sub-H39_ses-H39-2020-04-29-13-33-40-Disc5_ecephys+image/71dc411d-3f2d-47b5-96d8-c599cd50e733_external_file_0.mp4: OK
+2026-12-13 03:17:54,446 [    INFO] [66/85] sub-H36/sub-H36_ses-H36-2020-04-24-12-47-33-Disc6_ecephys+image/f7a70f22-ccae-4f3b-b561-ae556c82600a_external_file_0.mp4: OK
+2026-12-13 03:17:54,505 [    INFO] [67/85] sub-H11/sub-H11_ses-11-2019-08-30-12-58-04-Disc4_ecephys+image/3aacdbc1-4231-4847-aaf9-3e7a703f5ca9_external_file_0.mp4: OK
+2026-12-13 03:17:54,563 [    INFO] [68/85] sub-H28/sub-H28_ses-H28-2020-02-19-14-27-39-Disc3-20k_ecephys+image/cf896c7c-8002-469b-b804-ed8c3ca3ecee_external_file_0.mkv: OK
+2026-12-13 03:17:54,621 [    INFO] [69/85] sub-H28/sub-H28_ses-28-Disc4DLC-resnet50-Hao-MedPC-ephysFeb9shuffle1-800000-csv_image/c9e3aa63-46d3-45a3-bbfb-d466dc376489_external_file_0.mkv: OK
+2026-12-13 03:17:54,679 [    INFO] [70/85] sub-H40/sub-H40_ses-H40-2020-04-29-13-33-54-Disc5_ecephys+image/d6250090-3b42-45e9-9f12-8f6efd39a4e4_external_file_0.mp4: OK
+2026-12-13 03:17:54,735 [    INFO] [71/85] sub-H38/sub-H38_ses-H38-2020-04-29-10-04-41-Disc5_ecephys+image/ab10c3b7-8c16-4304-99ac-4cc4447e9cb4_external_file_0.mp4: OK
+2026-12-13 03:17:54,792 [    INFO] [72/85] sub-H25/sub-H25_ses-H25-2020-02-20-10-06-39-Disc4-3-5k_ecephys+image/75a2603a-74b5-40c9-b19b-129b62e01437_external_file_0.mkv: OK
+2026-12-13 03:17:54,849 [    INFO] [73/85] sub-H07/sub-H07_ses-7-2019-07-13-18-44-41-DiscS_ecephys+image/10e03885-8a53-41d5-bc97-f93cc0f3588d_external_file_0.mp4: OK
+2026-12-13 03:17:54,908 [    INFO] [74/85] sub-H34/sub-H34_ses-H34-2020-04-15-12-44-32-Disc5_ecephys+image/f6ab36b3-219d-4814-bec3-07b3b74e67c2_external_file_0.mp4: OK
+2026-12-13 03:17:54,965 [    INFO] [75/85] sub-H13/sub-H13_ses-13-2019-08-30-09-21-02-Disc4_ecephys+image/94eace81-2693-412e-83f7-731dba844543_external_file_0.mp4: OK
+2026-12-13 03:17:55,023 [    INFO] [76/85] sub-H41/sub-H41_ses-H41-2020-04-29-16-55-26-Disc5-9_ecephys+image/3a215d81-d87e-4746-8a74-e7174c1e6a64_external_file_0.mp4: OK
+2026-12-13 03:17:55,081 [    INFO] [77/85] sub-H27/sub-H27_ses-H27-2020-02-20-10-07-01-Disc4-20k_ecephys+image/61754922-1ff9-43e7-a489-eabb22a6e4b5_external_file_0.mkv: OK
+2026-12-13 03:17:55,140 [    INFO] [78/85] sub-H17/sub-H17_ses-H17-2019-10-31-14-10-52-Disc5-20khz_ecephys+image/2832d354-1480-459b-9897-585c7917ea03_external_file_0.mp4: OK
+2026-12-13 03:17:55,199 [    INFO] [79/85] sub-H22/sub-H22_ses-H22-2019-12-27-13-58-44-Disc3_ecephys+image/edba350f-ecf6-492f-a21f-a193b7bbd18b_external_file_0.mp4: OK
+2026-12-13 03:17:55,257 [    INFO] [80/85] sub-H19/sub-H19_ses-H19-2019-10-31-17-44-38-Disc5-3-5khz_ecephys+image/7e34b98f-bf68-4c39-8f11-8595a1f1a5a7_external_file_0.mp4: OK
+2026-12-13 03:17:55,315 [    INFO] [81/85] sub-H09/sub-H09_ses-9-2019-08-30-16-32-13-Disc4_ecephys+image/19701d9a-38a1-480b-bfd1-4f3490364588_external_file_0.mp4: OK
+2026-12-13 03:17:55,372 [    INFO] [82/85] sub-H35/sub-H35_ses-H35-2020-04-30-09-57-13-Disc7-8-22-23_ecephys+image/d185c4eb-62e3-4054-921c-0401fdc11f8e_external_file_0.mp4: OK
+2026-12-13 03:17:55,431 [    INFO] [83/85] sub-H33/sub-H33_ses-H33-2020-04-15-12-44-39-Disc5_ecephys+image/afc24c17-03a9-4516-a305-f2fa9a9fd253_external_file_0.mp4: OK
+2026-12-13 03:17:55,489 [    INFO] [84/85] sub-H32/sub-H32_ses-H32-2020-04-23-13-59-47-Disc5_ecephys+image/f4505742-82ff-4ad0-b914-4dc31ab1f339_external_file_0.mp4: OK
+2026-12-13 03:17:55,547 [    INFO] [85/85] sub-H32/sub-H32_ses-32-Disc6DLC-resnet50-Hao-MedPC-ephysFeb9shuffle1-800000-csv_image/b474da8b-444a-4181-8d6a-10d7a30c2af1_external_file_0.mp4: OK
+2026-12-13 03:17:56,986 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 574
+By severity:
+  ERROR: 97
+  WARNING: 392
+  INFO: 85
+By validator:
+  nwbinspector: 424
+  dandi: 85
+  pynwb: 65
+By standard:
+  N/A: 424
+  DANDI-LAYOUT: 85
+  NWB: 65
+2026-12-13 03:17:56,986 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.17.01Z-3929.log
+2026-12-13 03:17:57,531 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.17.57Z-18497.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
